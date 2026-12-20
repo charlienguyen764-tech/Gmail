@@ -1,0 +1,15 @@
+campaign = "Winter blend launch"
+email_type = "promotional"
+length = "short"
+goal = "Get existing subscribers to add the new winter blend to their next box."
+audience = "Current Fernleaf subscribers who have been with us 3+ months; they like trying new origins."
+key_messages = [
+  "Winter blend is back: Huila, Colombia with a natural-process Ethiopian Guji",
+  "Tasting notes: dark cherry, cocoa, orange peel",
+  "Limited run of 400 bags",
+]
+call_to_action = "Add the winter blend to your next box"
+cta_url = "https://example.com/winter-blend"
+offer = "15% off your first bag of winter blend with code WINTER15, until January 15"
+must_include = ["code WINTER15"]
+avoid = ["Mentioning holiday gift boxes (separate email)"]
