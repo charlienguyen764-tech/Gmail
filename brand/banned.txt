@@ -1,0 +1,2 @@
+# Phrases that must never appear, one per line. Letter case is ignored.
+# Lines starting with # are comments.
